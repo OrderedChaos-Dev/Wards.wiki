@@ -8,6 +8,7 @@ Welcome to the Wards wiki! Wards allows you to use those enchanted books you hav
 ### **Enchantments**  
 Wards support up to two enchantments: a primary and secondary one. Wards will always pick the strongest two enchantments, regardless of the enchantment's rareness. That means it will always favor Efficiency IV and Protection III over Mending. Enchanted books with three of the same max level enchantments can still be used, and the ward will simply choose the top two. See the sidebar on the right to see what each enchantment does in the ward's passive and active actions.  
 Right-click a ward while holding an enchanted book to place it on the ward. Right-click again to take the book back.
+<div align="center"><img src ="https://i.imgur.com/093HSVvl.png" /></div>  
 
 ### **Power**  
 Wards cannot function without power! They are fueled by lapis lazuli and must be occasionally refueled. Each lapis can power an activated ward for exactly one Minecraft day, and a ward can hold up to 5 lapis lazulis' worth of power (5 days). A ward is active as soon as an enchanted book is placed on it. Inactive wards only drain power at 1/10th the normal rate. Firing at targets takes up 0.5 seconds worth of power. Wards deactivate when out of fuel.
@@ -17,3 +18,71 @@ A ward's working range is based on the level of its primary enchantment. A ward'
 
 ### **Limitations**
 Wards draw magic from its enchanted book to create a zone of enchantment. Placing a ward within 15 blocks of another ward will interfere with its magical properties, deactivating both of them. Wards with overlapping zones will pulse redstone particles in the direction of the interfering ward. Inactive wards do not interfere with nearby wards.
+<div align="center"><img src ="https://i.imgur.com/yJ5lWLOl.png" /></div>  
+
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+Also, you can't summon Satan. I tried.  
+![](https://i.imgur.com/rdInLsxl.png)
