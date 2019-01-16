@@ -13,4 +13,4 @@ Right-click a ward while holding an enchanted book to place it on the ward. Righ
 Wards cannot function without power! They are fueled by lapis lazuli and must be occasionally refueled. Each lapis can power an activated ward for exactly one Minecraft day, and a ward can hold up to 5 lapis lazulis' worth of power (5 days). A ward is active as soon as an enchanted book is placed on it. Inactive wards only drain power at 1/10th the normal rate. Firing at targets takes up 0.5 seconds worth of power. Wards deactivate when out of fuel.
 
 ### **Limitations**
-Since a ward draws magic from its enchanted book, it requires an area free of other wards. Placing a ward within 15 blocks of another ward will interfere with its magical properties, deactivating both of them. Inactive wards do not interfere with nearby wards.
+Wards draw magic from its enchanted book to create a zone of enchantment. Placing a ward within 15 blocks of another ward will interfere with its magical properties, deactivating both of them. Wards with overlapping zones will pulse redstone particles in the direction of the interfering ward. Inactive wards do not interfere with nearby wards.
