@@ -1,0 +1,1 @@
+* [Home](https://github.com/mc-jt9/Wards/wiki)
