@@ -19,6 +19,7 @@ Sets affected mobs ablaze.
 
 ### Water
 _Aqua Affinity, Respiration, Lure, Depth Strider_  
+Extra damage to mobs in water.  
 Has a small chance to speed up the growth of nearby crops.  
 
 ### OOF  
