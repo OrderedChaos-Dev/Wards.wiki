@@ -20,12 +20,11 @@ A ward's working range is based on the level of its primary enchantment. A ward'
 Wards draw magic from its enchanted book to create a zone of enchantment. Placing a ward within 15 blocks of another ward will interfere with its magical properties, deactivating both of them. Wards with overlapping zones will pulse redstone particles in the direction of the interfering ward. Inactive wards do not interfere with nearby wards.
 <div align="center"><img src ="https://i.imgur.com/yJ5lWLOl.png" /></div>  
 
-### **Display Mode**  
-Right-clicking a ward with a stick toggles display mode, which disables all ward functions.
-
+### **Control**  
+Powering a ward with a redstone current of a power level higher than 1 will disable its expel magic function. Powering a ward with a strong current (power level > 12) disables the ward entirely.  
+Right-clicking a ward with a stick toggles display mode, which disables all ward functions.  
+Right-clicking a ward with a command block (as an OP) toggles admin mode, which only allows OPed players to switch enchanted books and disables the ward's passive power consumption.
 ### **Admin Mode**  
-Right-clicking a ward with a command block toggles admin mode, which only allows OPed players to switch enchanted books and disables the ward's passive power consumption.
-***
 
 ***
 
@@ -59,6 +58,10 @@ Right-clicking a ward with a command block toggles admin mode, which only allows
 
 ***
 
+***
+
+***
+
 
 ***
 
@@ -87,6 +90,34 @@ Right-clicking a ward with a command block toggles admin mode, which only allows
 ***
 
 ***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
 
 Also, you can't summon Satan. I tried.  
 ![](https://i.imgur.com/rdInLsxl.png)
