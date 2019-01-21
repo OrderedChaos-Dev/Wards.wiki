@@ -1,5 +1,6 @@
 Every 5 seconds, an active ward builds up enough magic and expels it in a burst of energy. These bursts damage all hostile mobs within the ward's range. The damage scales with the primary enchantment's level and deals bonus damage if the ward has a secondary enchantment. This burst also consumed 0.5 seconds of power, but is reabsorbed if no mobs are within range.
-Additionally, the type of magic expelled is based on the primary enchantment, giving the ward a special power.
+Additionally, the type of magic expelled is based on the primary enchantment, giving the ward a special power.  
+There is a damage multiplier setting in the config to scale the ward's damage.
 
 ![](https://i.imgur.com/Z5MBphVl.png)
 
